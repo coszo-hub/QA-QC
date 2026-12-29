@@ -1,0 +1,74 @@
+instrument,name
+CE02SHBP-LJ01D-06-CTDBPN106,Oregon Shelf Benthic Package CTD
+CE02SHBP-LJ01D-07-VEL3DC108,Oregon Shelf Benthic Package 3D Current Meter
+CE02SHBP-LJ01D-11-HYDBBA106,Oregon Shelf Benthic Package Broadband Hydrophone
+CE04OSBP-LJ01C-06-CTDBPO108,Oregon Offshore Benthic Package CTD
+CE04OSBP-LJ01C-07-VEL3DC107,Oregon Offshore Benthic Package 3D Current Meter
+CE04OSBP-LJ01C-11-HYDBBA105,Oregon Offshore Benthic Package Broadband Hydrophone
+CE04OSBP-LJ01C-11-HYDBBA110,Oregon Offshore Cabled Benthic Experiment Package Broadband Acoustic Receiver
+CE04OSPD-DP01B-01-CTDPFL105,Oregon Offshore Cabled Deep Profiler Mooring CTD
+CE04OSPD-DP01B-02-VEL3DA105,Oregon Offshore Cabled Deep Profiler Mooring 3-D Single Point Velocity Meter
+CE04OSPS-PC01B-4A-CTDPFA109,Oregon Offshore Cabled Shallow Profiler Mooring CTD
+CE04OSPS-SF01B-2A-CTDPFA107,Oregon Offshore Cabled Shallow Profiler Mooring CTD
+RS01SBPD-DP01A-01-CTDPFL104,Oregon Slope Base Deep Profiler CTD Profiler
+RS01SBPD-DP01A-02-VEL3DA103,Oregon Slope Base Deep Profiler 3D Current Meter
+RS01SBPS-PC01A-08-HYDBBA103,Oregon Slope Base Shallow Profiler Broadband Hydrophone
+RS01SBPS-PC01A-4A-CTDPFA103,Oregon Slope Base Shallow Profiler CTD Profiler
+RS01SBPS-SF01A-2A-CTDPFA102,Oregon Slope Base Shallow Profiler CTD Profiler
+RS01SLBS-LJ01A-05-HPIESA101,Oregon Slope Base Seafloor HPIES
+RS01SLBS-LJ01A-09-HYDBBA102,Oregon Slope Base Seafloor Broadband Hydrophone
+RS01SLBS-LJ01A-12-CTDPFB101,Oregon Slope Base Seafloor CTD
+RS01SLBS-MJ01A-05-HYDLFA101,Oregon Slope Base Seafloor Low-Frequency Hydrophone
+RS01SLBS-MJ01A-05-OBSBBA102,Oregon Slope Base Seafloor Broadband Ocean Bottom Seismometer
+RS01SLBS-MJ01A-06-PRESTA101,Oregon Slope Base Seafloor Pressure Sensor
+RS01SLBS-MJ01A-12-VEL3DB101,Oregon Slope Base Seafloor 3D Current Meter
+RS01SUM1-LJ01B-05-HYDLFA104,Southern Hydrate Ridge Flank Low-Frequency Hydrophone
+RS01SUM1-LJ01B-05-OBSBBA101,Southern Hydrate Summit 1 Seafloor Broadband Ocean Bottom Seismometer
+RS01SUM1-LJ01B-06-OBSSPA103,Southern Hydrate Summit 1 Seafloor Short-Period Ocean Bottom Seismometer
+RS01SUM1-LJ01B-07-OBSSPA102,Southern Hydrate Summit 1 Seafloor Short-Period Ocean Bottom Seismometer
+RS01SUM1-LJ01B-08-OBSSPA101,Southern Hydrate Summit 1 Seafloor Short-Period Ocean Bottom Seismometer
+RS01SUM1-LJ01B-09-PRESTB102,Southern Hydrate Ridge Flank Seafloor Pressure
+RS01SUM1-LJ01B-12-VEL3DB104,Southern Hydrate Ridge Flank 3D Current Meter
+RS01SUM2-MJ01B-08-OVRSRA101,Southern Hydrate Summit 2 Seafloor Overview Sonar
+RS01SUM2-MJ01B-10-QNTSRA101,Southern Hydrate Summit 2 Seafloor Quantification Sonar
+RS01SUM2-MJ01B-11-CTDPFA110,Southern Hydrate Summit 2 Seafloor CTD
+RS01SUM2-MJ01B-12-ADCPSK101,Southern Hydrate Ridge Summit ADCP
+RS03ASHS-MJ03B-05-OBSSPA302,ASHES Vent Field Short-Period Ocean Bottom Seismometer
+RS03ASHS-MJ03B-06-OBSSPA301,ASHES Vent Field Short-Period Ocean Bottom Seismometer
+RS03ASHS-MJ03B-07-TMPSFA301,ASHES Hydrothermal Field Thermistor Array
+RS03ASHS-MJ03B-09-BOTPTA304,ASHES Hydrothermal Field Seafloor Pressure
+RS03ASHS-MJ03B-10-CTDPFB304,ASHES Hydrothermal Field CTD
+RS03ASHS-MJ03B-12-COVISA301,ASHES Vent Field Vent Imaging Sonar
+RS03AXBS-LJ03A-05-HPIESA301,Axial Seamount Base Seafloor HPIES
+RS03AXBS-LJ03A-09-HYDBBA302,Axial Seamount Base Seafloor Broadband Hydrophone
+RS03AXBS-LJ03A-12-CTDPFB301,Axial Seamount Base Seafloor CTD
+RS03AXBS-MJ03A-05-HYDLFA301,Axial Seamount Base Seafloor Low-Frequency Hydrophone
+RS03AXBS-MJ03A-05-OBSBBA303,Axial Base Seafloor Broadband Ocean Bottom Seismometer
+RS03AXBS-MJ03A-06-PRESTA301,Axial Seamount Base Seafloor Pressure Sensor
+RS03AXBS-MJ03A-12-VEL3DB301,Axial Seamount Base Seafloor 3D Current Meter
+RS03AXPD-DP03A-01-CTDPFL304,Axial Seamount Deep Profiler CTD Profiler
+RS03AXPD-DP03A-02-VEL3DA303,Axial Seamount Deep Profiler 3D Current Meter
+RS03AXPS-PC03A-08-HYDBBA303,Axial Seamount Shallow Profiler Broadband Hydrophone
+RS03AXPS-PC03A-4A-CTDPFA303,Axial Seamount Shallow Profiler CTD Profiler
+RS03AXPS-SF03A-2A-CTDPFA302,Axial Seamount Shallow Profiler CTD Profiler
+RS03CCAL-MJ03F-05-BOTPTA301,Axial Seamount Central Caldera Seafloor Pressure
+RS03CCAL-MJ03F-06-HYDLFA305,Axial Seamount Central Caldera Low-Frequency Hydrophone
+RS03CCAL-MJ03F-06-OBSBBA301,Central Caldera Broadband Ocean Bottom Seismometer
+RS03CCAL-MJ03F-07-A0ABPA301,Central Caldera A-0-A Pressure Sensor
+RS03CCAL-MJ03F-08-SCTAAA301,Central Caldera Self-Calibrating Triaxial Accelerometer
+RS03CCAL-MJ03F-09-SCPRAA301,Central Caldera Self-Calibrating Pressure Recorder
+RS03CCAL-MJ03F-12-CTDPFB305,Axial Seamount Central Caldera CTD
+RS03ECAL-MJ03E-05-OBSSPA303,Eastern Caldera Short-Period Ocean Bottom Seismometer
+RS03ECAL-MJ03E-06-BOTPTA302,Axial Seamount Eastern Caldera Seafloor Pressure
+RS03ECAL-MJ03E-08-OBSSPA304,Eastern Caldera Short-Period Ocean Bottom Seismometer
+RS03ECAL-MJ03E-09-HYDLFA304,Axial Seamount Eastern Caldera Low-Frequency Hydrophone
+RS03ECAL-MJ03E-09-OBSBBA302,Eastern Caldera Broadband Ocean Bottom Seismometer
+RS03ECAL-MJ03E-12-CTDPFB306,Axial Seamount Eastern Caldera CTD
+RS03INT1-MJ03C-07-D1000A301,International District Fluid Sampler Temperature Probe
+RS03INT1-MJ03C-09-THSPHA301,International District Hydrothermal Field 1 Vent Fluid Thermistor/pH
+RS03INT1-MJ03C-09-TRHPHA302,International District Hydrothermal Field 1 Vent Fluid Thermistor/pH
+RS03INT1-MJ03C-10-TRHPHA301,International District Hydrothermal Field 1 Vent Fluid Thermistor/pH
+RS03INT2-MJ03D-05-OBSSPA305,International District Vent Field 2 Short-Period Ocean Bottom Seismometer
+RS03INT2-MJ03D-06-BOTPTA303,International District Hydrothermal Field 2 Seafloor Pressure
+RS03INT2-MJ03D-11-CTDPFB307,International District Hydrothermal Field 2 CTD
+RS03INT2-MJ03D-12-VEL3DB304,International District Hydrothermal Field 2 3D Current Meter
